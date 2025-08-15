@@ -17,7 +17,7 @@ public class HomeController : Controller
     {
         var lista = new List<Perro>();
         var random = new Random();
-        string[] tamanos = { "Pequeño", "Mediano", "Grande" };
+        string[] tamaños = { "Pequeño", "Mediano", "Grande" };
 
         
         for (int i = 1; i <= 120; i++)
